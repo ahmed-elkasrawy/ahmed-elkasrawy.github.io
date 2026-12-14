@@ -16,4 +16,9 @@ PORTFOLIO.experience = [
     organization: { ar: 'عمل حر — عن بُعد', en: 'Freelance — Remote' },
     description: { ar: 'تنسيق وإخراج أبحاث أكاديمية وتقارير، وبناء عروض PowerPoint مرتبة وقابلة للعرض، وتنسيق مستندات Word بشكل احترافي.', en: 'Format and lay out academic research and reports, build tidy presentation-ready PowerPoint decks, and format Word documents professionally.' },
   },
+  {
+    title: { ar: 'العمل بالذكاء الاصطناعي في إنجاز المشاريع', en: 'AI-Assisted Project Delivery' },
+    organization: { ar: 'عمل حر', en: 'Freelance' },
+    description: { ar: 'استخدام أدوات زي ChatGPT وClaude وGemini في البحث وتجهيز التقارير والعروض وتنظيم البيانات، مع مراجعة كل مخرج والتأكد منه قبل التسليم.', en: 'Use tools such as ChatGPT, Claude and Gemini for research, preparing reports and presentations, and organizing data, reviewing and checking every output before delivery.' },
+  },
 ];

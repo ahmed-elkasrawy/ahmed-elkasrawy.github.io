@@ -22,6 +22,11 @@ PORTFOLIO.skills = [
   },
   {
     icon: 'grid',
+    title: { ar: 'أدوات الذكاء الاصطناعي', en: 'AI tools' },
+    items: ['ChatGPT', 'Claude', 'Gemini'],
+  },
+  {
+    icon: 'grid',
     learning: true,
     title: { ar: 'أساسيات (قيد التعلم)', en: 'Foundations (learning)' },
     items: ['Power BI', 'SQL', 'Python'],
