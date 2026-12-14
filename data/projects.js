@@ -10,7 +10,7 @@ PORTFOLIO.categories = [
 // كل مشروع كارت واحد: صفحة تقرير للعرض + ملف Excel للتنزيل. الأسماء والأرقام توضيحية.
 PORTFOLIO.projects = [
   {
-    id: 'bank-reconciliation', category: 'accounting',
+    id: 'bank-reconciliation', format: 'feature', category: 'accounting',
     title: { ar: 'مطابقة بنكية شهرية', en: 'Monthly Bank Reconciliation' },
     description: { ar: 'كشف البنك مقابل دفتر الأستاذ، والفرق بيتقفل لحد صفر.', en: 'Bank statement against the general ledger, tied out to a zero difference.' },
     details: {
@@ -20,10 +20,10 @@ PORTFOLIO.projects = [
     tools: ['Microsoft Excel', 'VLOOKUP', 'SUMIF', { ar: 'رسم بياني', en: 'Chart' }],
     pdf: 'assets/reports/bank-reconciliation.pdf',
     xlsx: 'assets/samples/Ahmed-Elkasrawy-Bank-Reconciliation-Sample.xlsx',
-    images: [{ src: 'assets/samples/bank-reconciliation.webp', alt: { ar: 'صفحة تقرير المطابقة البنكية ببيانات توضيحية', en: 'Bank reconciliation report page with illustrative data' } }],
+    images: [{ src: 'assets/cards/bank-reconciliation.webp', alt: { ar: 'صفحة تقرير المطابقة البنكية ببيانات توضيحية', en: 'Bank reconciliation report page with illustrative data' } }],
   },
   {
-    id: 'order-tracking', category: 'excel-reports',
+    id: 'order-tracking', format: 'standard', category: 'excel-reports',
     title: { ar: 'متابعة الأوردرات وحالة التنفيذ', en: 'Order Tracking & Delivery Status' },
     description: { ar: 'سبعة أوردرات على المراحل، والمتأخر بعدده وقيمته ونسبته.', en: 'Seven orders across the stages, with late orders counted, valued and shared.' },
     details: {
@@ -33,10 +33,10 @@ PORTFOLIO.projects = [
     tools: ['Microsoft Excel', 'COUNTIFS', 'SUMIF', { ar: 'رسم بياني', en: 'Chart' }],
     pdf: 'assets/reports/order-tracking.pdf',
     xlsx: 'assets/samples/Ahmed-Elkasrawy-Order-Tracking-Sample.xlsx',
-    images: [{ src: 'assets/samples/order-tracking.webp', alt: { ar: 'صفحة تقرير متابعة الأوردرات ببيانات توضيحية', en: 'Order tracking report page with illustrative data' } }],
+    images: [{ src: 'assets/cards/order-tracking.webp', alt: { ar: 'صفحة تقرير متابعة الأوردرات ببيانات توضيحية', en: 'Order tracking report page with illustrative data' } }],
   },
   {
-    id: 'ageing-statement', category: 'accounting',
+    id: 'ageing-statement', format: 'standard', category: 'accounting',
     title: { ar: 'أعمار الديون وكشف حساب عميل', en: 'Debt Ageing & Customer Statement' },
     description: { ar: 'أرصدة العملاء مقسّمة على شرائح التأخر ٣٠/٦٠/٩٠+.', en: 'Customer balances split into 30, 60 and 90+ day buckets.' },
     details: {
@@ -46,10 +46,10 @@ PORTFOLIO.projects = [
     tools: ['Microsoft Excel', 'SUMIF', 'COUNTIFS', { ar: 'رسم بياني', en: 'Chart' }],
     pdf: 'assets/reports/ageing-statement.pdf',
     xlsx: 'assets/samples/Ahmed-Elkasrawy-Ageing-Statement-Sample.xlsx',
-    images: [{ src: 'assets/samples/ageing-statement.webp', alt: { ar: 'صفحة تقرير أعمار الديون ببيانات توضيحية', en: 'Debt ageing report page with illustrative data' } }],
+    images: [{ src: 'assets/cards/ageing-statement.webp', alt: { ar: 'صفحة تقرير أعمار الديون ببيانات توضيحية', en: 'Debt ageing report page with illustrative data' } }],
   },
   {
-    id: 'cheque-tracking', category: 'cheques',
+    id: 'cheque-tracking', format: 'standard', category: 'cheques',
     title: { ar: 'متابعة الشيكات والاستحقاقات', en: 'Cheque Tracking & Due Dates' },
     description: { ar: 'كل شيك بتاريخ استحقاقه وحالته، والملخص بيجمع كل حالة لوحدها.', en: 'Every cheque by due date and status, with each status totalled separately.' },
     details: {
@@ -57,12 +57,12 @@ PORTFOLIO.projects = [
       en: 'Cheques are listed by due date and colour-coded by status: collected, outstanding, overdue and returned. The remaining amount updates after each collection, and the summary totals each status separately with SUMIF. Names and figures are illustrative.'
     },
     tools: ['Microsoft Excel', 'SUMIF', { ar: 'تنسيق شرطي', en: 'Conditional formatting' }],
-    pdf: 'assets/projects/Ahmed-Elkasrawy-Cheque-Tracking.pdf',
+    pdf: 'assets/reports/cheque-tracking.pdf',
     xlsx: 'assets/samples/Ahmed-Elkasrawy-Cheque-Tracker-Sample.xlsx',
-    images: [{ src: 'assets/projects/cheques.webp', alt: { ar: 'صفحة تقرير متابعة الشيكات', en: 'Cheque tracking report page' } }],
+    images: [{ src: 'assets/cards/cheque-tracking.webp', alt: { ar: 'صفحة تقرير متابعة الشيكات', en: 'Cheque tracking report page' } }],
   },
   {
-    id: 'client-settlement', category: 'customer-settlements',
+    id: 'client-settlement', format: 'standard', category: 'customer-settlements',
     title: { ar: 'تصفية حساب عميل', en: 'Client Account Settlement' },
     description: { ar: 'النقلات والنولون والكارتة والعهدة والرصيد في ورقة واحدة.', en: 'Trips, haulage, card fees, advances and the balance on one sheet.' },
     details: {
@@ -70,12 +70,12 @@ PORTFOLIO.projects = [
       en: 'Every trip is logged with its date, route, trip count and rate, and formulas work out the amount due: (trips × rate) + card fee − advance. The sheet closes with a summary of the previous balance, payments and the final balance, with deductions in red. Names and figures are illustrative.'
     },
     tools: ['Microsoft Excel', { ar: 'معادلات', en: 'Formulas' }, 'SUM'],
-    pdf: 'assets/projects/Ahmed-Elkasrawy-Invoicing-Collections.pdf',
+    pdf: 'assets/reports/client-settlement.pdf',
     xlsx: 'assets/samples/Ahmed-Elkasrawy-Client-Settlement-Sample.xlsx',
-    images: [{ src: 'assets/samples/client-settlement.webp', alt: { ar: 'لقطة من ورقة تصفية حساب عميل ببيانات توضيحية', en: 'Screenshot of the client settlement sheet with illustrative data' } }],
+    images: [{ src: 'assets/cards/client-settlement.webp', alt: { ar: 'لقطة من ورقة تصفية حساب عميل ببيانات توضيحية', en: 'Screenshot of the client settlement sheet with illustrative data' } }],
   },
   {
-    id: 'monthly-expenses', category: 'excel-reports',
+    id: 'monthly-expenses', format: 'compact', category: 'excel-reports',
     title: { ar: 'تقرير المصاريف الشهرية', en: 'Monthly Expenses Report' },
     description: { ar: 'مصاريف شهرين بند بند: الفرق ونسبة التغير وأعلى بند.', en: 'Two months line by line: the difference, the change and the biggest item.' },
     details: {
@@ -83,12 +83,12 @@ PORTFOLIO.projects = [
       en: 'Each expense line sits beside the previous month, with the difference and percentage change calculated by formula, and new lines marked instead of dividing by zero. A chart under the table shows spending by category, and a side summary uses INDEX and MATCH to name the biggest item and the largest increase. Figures are illustrative.'
     },
     tools: ['Microsoft Excel', { ar: 'جداول ورسوم', en: 'Charts' }, 'INDEX/MATCH'],
-    pdf: 'assets/projects/Ahmed-Elkasrawy-Monthly-Expenses.pdf',
+    pdf: 'assets/reports/monthly-expenses.pdf',
     xlsx: 'assets/samples/Ahmed-Elkasrawy-Monthly-Expenses-Sample.xlsx',
-    images: [{ src: 'assets/projects/expenses.webp', alt: { ar: 'لقطة من تقرير المصاريف الشهرية ببيانات توضيحية', en: 'Screenshot of the monthly expenses report with illustrative data' } }],
+    images: [{ src: 'assets/cards/monthly-expenses.webp', alt: { ar: 'لقطة من تقرير المصاريف الشهرية ببيانات توضيحية', en: 'Screenshot of the monthly expenses report with illustrative data' } }],
   },
   {
-    id: 'custody-ledger', category: 'transportation-custody',
+    id: 'custody-ledger', format: 'compact', category: 'transportation-custody',
     title: { ar: 'سجل العهد والجرد', en: 'Custody & Inventory Ledger' },
     description: { ar: 'عهدة على رقم السيارة وتاريخ النقلة، مع ملخص للعهد غير المقفلة.', en: 'Advances tied to a truck and trip date, with unsettled amounts summarised.' },
     details: {
@@ -96,8 +96,32 @@ PORTFOLIO.projects = [
       en: 'Each advance sits against a driver, a truck number and the trip date, with the trip count and advance value on every line. White rows are papers still with the client; blue rows are papers received and closed. A summary at the bottom totals trips, advance value and unsettled amounts with COUNTIF and SUMIF. Names and figures are illustrative.'
     },
     tools: ['Microsoft Excel', 'COUNTIF', 'SUMIF'],
-    pdf: 'assets/projects/Ahmed-Elkasrawy-Inventory-Ledger.pdf',
+    pdf: 'assets/reports/custody-ledger.pdf',
     xlsx: 'assets/samples/Ahmed-Elkasrawy-Salt-Custody-Sample.xlsx',
-    images: [{ src: 'assets/projects/inventory.webp', alt: { ar: 'صفحة تقرير سجل الجرد والعهد', en: 'Inventory and custody ledger report page' } }],
+    images: [{ src: 'assets/cards/custody-ledger.webp', alt: { ar: 'صفحة تقرير سجل الجرد والعهد', en: 'Inventory and custody ledger report page' } }],
+  },
+  {
+    id: 'pivot-sales', format: 'standard', category: 'excel-reports',
+    title: { ar: 'تحليل مبيعات بجدول محوري', en: 'Pivot Sales Analysis' },
+    description: { ar: 'المنطقة في الصفوف والشهر في الأعمدة، مع الإجماليات والترتيب.', en: 'Regions down the side, months across the top, with subtotals that add up.' },
+    details: {
+      ar: 'الجدول المحوري هو قلب الصفحة: المنطقة في الصفوف والشهر في الأعمدة، وكل صف وكل عمود بيجمع لوحده والإجمالي العام واحد في الحالتين. جانب الجدول رسم بياني للإجمالي الشهري، وقائمة الحقول ظاهرة فوق عشان يبان إنه جدول محوري حقيقي مش ملخص. الأرقام توضيحية.',
+      en: 'The pivot grid is the centre of the page: regions down the rows, months across the columns, with every row and column subtotalling and both grand totals agreeing. A column chart of the monthly total sits beside it, and the field list is shown so it reads as a real pivot rather than a summary. Figures are illustrative.'
+    },
+    tools: ['Microsoft Excel', { ar: 'جدول محوري', en: 'PivotTable' }, 'SUMIFS', { ar: 'رسم بياني', en: 'Chart' }],
+    pdf: 'assets/reports/pivot-sales.pdf',
+    images: [{ src: 'assets/cards/pivot-sales.webp', alt: { ar: 'صفحة تحليل مبيعات بجدول محوري', en: 'Pivot sales analysis page' } }],
+  },
+  {
+    id: 'company-dashboard', format: 'feature', category: 'excel-reports',
+    title: { ar: 'لوحة متابعة الشركة', en: 'Company Performance Dashboard' },
+    description: { ar: 'الميزانية والمصروف لكل قسم في صفحة واحدة: مؤشرات وثلاثة رسوم.', en: 'Budget against spend per department on one page: tiles plus three chart types.' },
+    details: {
+      ar: 'الصفحة مجمّعة كلوحة: أربعة مؤشرات فوق، وبعدها المصروف لكل قسم واتجاه الشهر ونسبة التنفيذ كدايرة، وتحتهم جدول الأقسام بالمتبقي. كل رقم في اللوحة راجع لنفس المصدر: إجمالي الميزانية = مجموع الأقسام، والمتبقي = الميزانية − المصروف. الأسماء والأرقام توضيحية.',
+      en: 'The page is laid out as a dashboard: four tiles on top, then spend per department, the month trend and the execution share as a donut, with the department table and its remaining balance underneath. Every figure traces to the same source: the budget total is the sum of the departments, and remaining is budget minus spend. Names and figures are illustrative.'
+    },
+    tools: ['Microsoft Excel', { ar: 'لوحة مؤشرات', en: 'Dashboard' }, 'SUMIF', { ar: 'رسوم متعددة', en: 'Multiple charts' }],
+    pdf: 'assets/reports/company-dashboard.pdf',
+    images: [{ src: 'assets/cards/company-dashboard.webp', alt: { ar: 'لوحة متابعة الشركة ببيانات توضيحية', en: 'Company dashboard with illustrative data' } }],
   },
 ];
