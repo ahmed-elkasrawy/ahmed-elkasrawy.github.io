@@ -12,10 +12,10 @@ PORTFOLIO.projects = [
   {
     id: 'company-dashboard', format: 'feature', category: 'excel-reports',
     title: { ar: 'لوحة متابعة الشركة', en: 'Company Performance Dashboard' },
-    description: { ar: 'الميزانية والمصروف لكل قسم في صفحة واحدة: مؤشرات وثلاثة رسوم.', en: 'Budget against spend per department on one page: tiles plus three chart types.' },
+    description: { ar: 'الميزانية والمصروف لكل قسم في صفحة واحدة: مؤشرات وأربعة رسوم.', en: 'Budget against spend per department on one page: tiles plus four chart types.' },
     details: {
       ar: 'الصفحة مجمّعة كلوحة: أربعة مؤشرات فوق، وبعدها المصروف لكل قسم واتجاه الشهر ونسبة التنفيذ كدايرة، وتحتهم جدول الأقسام بالمتبقي. كل رقم في اللوحة راجع لنفس المصدر: إجمالي الميزانية = مجموع الأقسام، والمتبقي = الميزانية − المصروف. الأسماء والأرقام توضيحية.',
-      en: 'The page is laid out as a dashboard: four tiles on top, then spend per department, the month trend and the execution share as a donut, with the department table and its remaining balance underneath. Every figure traces to the same source: the budget total is the sum of the departments, and remaining is budget minus spend. Names and figures are illustrative.'
+      en: 'The page is laid out as a dashboard: four tiles on top, then spend per department, the month trend and the execution share as a donut, with the department table and its remaining balance underneath. Every figure traces to the same source: the budget total is the sum of the departments, and remaining is budget minus spend. The workbook recalculates all of it from the department table itself, with four real chart objects. Names and figures are illustrative.'
     },
     tools: ['Microsoft Excel', { ar: 'لوحة مؤشرات', en: 'Dashboard' }, 'SUMIF', { ar: 'رسوم متعددة', en: 'Multiple charts' }],
     pdf: 'assets/reports/company-dashboard.pdf',
