@@ -10,6 +10,18 @@ PORTFOLIO.categories = [
 // كل مشروع كارت واحد: صفحة تقرير للعرض + ملف Excel للتنزيل. الأسماء والأرقام توضيحية.
 PORTFOLIO.projects = [
   {
+    id: 'company-dashboard', format: 'feature', category: 'excel-reports',
+    title: { ar: 'لوحة متابعة الشركة', en: 'Company Performance Dashboard' },
+    description: { ar: 'الميزانية والمصروف لكل قسم في صفحة واحدة: مؤشرات وثلاثة رسوم.', en: 'Budget against spend per department on one page: tiles plus three chart types.' },
+    details: {
+      ar: 'الصفحة مجمّعة كلوحة: أربعة مؤشرات فوق، وبعدها المصروف لكل قسم واتجاه الشهر ونسبة التنفيذ كدايرة، وتحتهم جدول الأقسام بالمتبقي. كل رقم في اللوحة راجع لنفس المصدر: إجمالي الميزانية = مجموع الأقسام، والمتبقي = الميزانية − المصروف. الأسماء والأرقام توضيحية.',
+      en: 'The page is laid out as a dashboard: four tiles on top, then spend per department, the month trend and the execution share as a donut, with the department table and its remaining balance underneath. Every figure traces to the same source: the budget total is the sum of the departments, and remaining is budget minus spend. Names and figures are illustrative.'
+    },
+    tools: ['Microsoft Excel', { ar: 'لوحة مؤشرات', en: 'Dashboard' }, 'SUMIF', { ar: 'رسوم متعددة', en: 'Multiple charts' }],
+    pdf: 'assets/reports/company-dashboard.pdf',
+    xlsx: 'assets/samples/Ahmed-Elkasrawy-Company-Dashboard-Sample.xlsx',
+    images: [{ src: 'assets/cards/company-dashboard.webp', w: 1200, h: 947, alt: { ar: 'لوحة متابعة الشركة ببيانات توضيحية', en: 'Company dashboard with illustrative data' } }],
+  },  {
     id: 'bank-reconciliation', format: 'feature', category: 'accounting',
     title: { ar: 'مطابقة بنكية شهرية', en: 'Monthly Bank Reconciliation' },
     description: { ar: 'كشف البنك مقابل دفتر الأستاذ، والفرق بيتقفل لحد صفر.', en: 'Bank statement against the general ledger, tied out to a zero difference.' },
@@ -20,7 +32,7 @@ PORTFOLIO.projects = [
     tools: ['Microsoft Excel', 'VLOOKUP', 'SUMIF', { ar: 'رسم بياني', en: 'Chart' }],
     pdf: 'assets/reports/bank-reconciliation.pdf',
     xlsx: 'assets/samples/Ahmed-Elkasrawy-Bank-Reconciliation-Sample.xlsx',
-    images: [{ src: 'assets/cards/bank-reconciliation.webp', alt: { ar: 'صفحة تقرير المطابقة البنكية ببيانات توضيحية', en: 'Bank reconciliation report page with illustrative data' } }],
+    images: [{ src: 'assets/cards/bank-reconciliation.webp', w: 1200, h: 956, alt: { ar: 'صفحة تقرير المطابقة البنكية ببيانات توضيحية', en: 'Bank reconciliation report page with illustrative data' } }],
   },
   {
     id: 'order-tracking', format: 'standard', category: 'excel-reports',
@@ -33,7 +45,7 @@ PORTFOLIO.projects = [
     tools: ['Microsoft Excel', 'COUNTIFS', 'SUMIF', { ar: 'رسم بياني', en: 'Chart' }],
     pdf: 'assets/reports/order-tracking.pdf',
     xlsx: 'assets/samples/Ahmed-Elkasrawy-Order-Tracking-Sample.xlsx',
-    images: [{ src: 'assets/cards/order-tracking.webp', alt: { ar: 'صفحة تقرير متابعة الأوردرات ببيانات توضيحية', en: 'Order tracking report page with illustrative data' } }],
+    images: [{ src: 'assets/cards/order-tracking.webp', w: 1200, h: 663, alt: { ar: 'صفحة تقرير متابعة الأوردرات ببيانات توضيحية', en: 'Order tracking report page with illustrative data' } }],
   },
   {
     id: 'ageing-statement', format: 'standard', category: 'accounting',
@@ -46,7 +58,7 @@ PORTFOLIO.projects = [
     tools: ['Microsoft Excel', 'SUMIF', 'COUNTIFS', { ar: 'رسم بياني', en: 'Chart' }],
     pdf: 'assets/reports/ageing-statement.pdf',
     xlsx: 'assets/samples/Ahmed-Elkasrawy-Ageing-Statement-Sample.xlsx',
-    images: [{ src: 'assets/cards/ageing-statement.webp', alt: { ar: 'صفحة تقرير أعمار الديون ببيانات توضيحية', en: 'Debt ageing report page with illustrative data' } }],
+    images: [{ src: 'assets/cards/ageing-statement.webp', w: 1200, h: 798, alt: { ar: 'صفحة تقرير أعمار الديون ببيانات توضيحية', en: 'Debt ageing report page with illustrative data' } }],
   },
   {
     id: 'cheque-tracking', format: 'standard', category: 'cheques',
@@ -59,7 +71,7 @@ PORTFOLIO.projects = [
     tools: ['Microsoft Excel', 'SUMIF', { ar: 'تنسيق شرطي', en: 'Conditional formatting' }],
     pdf: 'assets/reports/cheque-tracking.pdf',
     xlsx: 'assets/samples/Ahmed-Elkasrawy-Cheque-Tracker-Sample.xlsx',
-    images: [{ src: 'assets/cards/cheque-tracking.webp', alt: { ar: 'صفحة تقرير متابعة الشيكات', en: 'Cheque tracking report page' } }],
+    images: [{ src: 'assets/cards/cheque-tracking.webp', w: 1200, h: 703, alt: { ar: 'صفحة تقرير متابعة الشيكات', en: 'Cheque tracking report page' } }],
   },
   {
     id: 'client-settlement', format: 'standard', category: 'customer-settlements',
@@ -72,7 +84,7 @@ PORTFOLIO.projects = [
     tools: ['Microsoft Excel', { ar: 'معادلات', en: 'Formulas' }, 'SUM'],
     pdf: 'assets/reports/client-settlement.pdf',
     xlsx: 'assets/samples/Ahmed-Elkasrawy-Client-Settlement-Sample.xlsx',
-    images: [{ src: 'assets/cards/client-settlement.webp', alt: { ar: 'لقطة من ورقة تصفية حساب عميل ببيانات توضيحية', en: 'Screenshot of the client settlement sheet with illustrative data' } }],
+    images: [{ src: 'assets/cards/client-settlement.webp', w: 1200, h: 617, alt: { ar: 'لقطة من ورقة تصفية حساب عميل ببيانات توضيحية', en: 'Screenshot of the client settlement sheet with illustrative data' } }],
   },
   {
     id: 'monthly-expenses', format: 'compact', category: 'excel-reports',
@@ -85,7 +97,7 @@ PORTFOLIO.projects = [
     tools: ['Microsoft Excel', { ar: 'جداول ورسوم', en: 'Charts' }, 'INDEX/MATCH'],
     pdf: 'assets/reports/monthly-expenses.pdf',
     xlsx: 'assets/samples/Ahmed-Elkasrawy-Monthly-Expenses-Sample.xlsx',
-    images: [{ src: 'assets/cards/monthly-expenses.webp', alt: { ar: 'لقطة من تقرير المصاريف الشهرية ببيانات توضيحية', en: 'Screenshot of the monthly expenses report with illustrative data' } }],
+    images: [{ src: 'assets/cards/monthly-expenses.webp', w: 1200, h: 819, alt: { ar: 'لقطة من تقرير المصاريف الشهرية ببيانات توضيحية', en: 'Screenshot of the monthly expenses report with illustrative data' } }],
   },
   {
     id: 'custody-ledger', format: 'compact', category: 'transportation-custody',
@@ -98,7 +110,7 @@ PORTFOLIO.projects = [
     tools: ['Microsoft Excel', 'COUNTIF', 'SUMIF'],
     pdf: 'assets/reports/custody-ledger.pdf',
     xlsx: 'assets/samples/Ahmed-Elkasrawy-Salt-Custody-Sample.xlsx',
-    images: [{ src: 'assets/cards/custody-ledger.webp', alt: { ar: 'صفحة تقرير سجل الجرد والعهد', en: 'Inventory and custody ledger report page' } }],
+    images: [{ src: 'assets/cards/custody-ledger.webp', w: 1200, h: 723, alt: { ar: 'صفحة تقرير سجل الجرد والعهد', en: 'Inventory and custody ledger report page' } }],
   },
   {
     id: 'pivot-sales', format: 'standard', category: 'excel-reports',
@@ -111,19 +123,6 @@ PORTFOLIO.projects = [
     tools: ['Microsoft Excel', { ar: 'جدول محوري', en: 'PivotTable' }, 'SUMIFS', { ar: 'رسم بياني', en: 'Chart' }],
     pdf: 'assets/reports/pivot-sales.pdf',
     xlsx: 'assets/samples/Ahmed-Elkasrawy-Pivot-Sales-Sample.xlsx',
-    images: [{ src: 'assets/cards/pivot-sales.webp', alt: { ar: 'صفحة تحليل مبيعات بجدول محوري', en: 'Pivot sales analysis page' } }],
-  },
-  {
-    id: 'company-dashboard', format: 'feature', category: 'excel-reports',
-    title: { ar: 'لوحة متابعة الشركة', en: 'Company Performance Dashboard' },
-    description: { ar: 'الميزانية والمصروف لكل قسم في صفحة واحدة: مؤشرات وثلاثة رسوم.', en: 'Budget against spend per department on one page: tiles plus three chart types.' },
-    details: {
-      ar: 'الصفحة مجمّعة كلوحة: أربعة مؤشرات فوق، وبعدها المصروف لكل قسم واتجاه الشهر ونسبة التنفيذ كدايرة، وتحتهم جدول الأقسام بالمتبقي. كل رقم في اللوحة راجع لنفس المصدر: إجمالي الميزانية = مجموع الأقسام، والمتبقي = الميزانية − المصروف. الأسماء والأرقام توضيحية.',
-      en: 'The page is laid out as a dashboard: four tiles on top, then spend per department, the month trend and the execution share as a donut, with the department table and its remaining balance underneath. Every figure traces to the same source: the budget total is the sum of the departments, and remaining is budget minus spend. Names and figures are illustrative.'
-    },
-    tools: ['Microsoft Excel', { ar: 'لوحة مؤشرات', en: 'Dashboard' }, 'SUMIF', { ar: 'رسوم متعددة', en: 'Multiple charts' }],
-    pdf: 'assets/reports/company-dashboard.pdf',
-    xlsx: 'assets/samples/Ahmed-Elkasrawy-Company-Dashboard-Sample.xlsx',
-    images: [{ src: 'assets/cards/company-dashboard.webp', alt: { ar: 'لوحة متابعة الشركة ببيانات توضيحية', en: 'Company dashboard with illustrative data' } }],
+    images: [{ src: 'assets/cards/pivot-sales.webp', w: 1200, h: 586, alt: { ar: 'صفحة تحليل مبيعات بجدول محوري', en: 'Pivot sales analysis page' } }],
   },
 ];
