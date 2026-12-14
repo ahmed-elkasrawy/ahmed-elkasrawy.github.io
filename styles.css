@@ -315,58 +315,6 @@ html[dir="rtl"] .portrait__frame { transform: translate(-16px, 16px); }
 html[lang="ar"] .portrait__badge-num { font-family: 'Alexandria', sans-serif; letter-spacing: 0; font-size: .68rem; line-height: 1.2; }
 @keyframes float { 0%, 100% { transform: translateY(0) rotate(-4deg); } 50% { transform: translateY(-10px) rotate(3deg); } }
 
-/* dark: spreadsheet panel */
-.workbook {
-  display: none; width: 100%; max-width: 470px; margin-inline: auto;
-  border-radius: var(--radius-sm); overflow: hidden;
-  border: 1px solid var(--line-base);
-  background: #13201d;
-  box-shadow: 0 24px 70px rgba(0, 0, 0, .45);
-}
-[data-theme="dark"] .hero__media .portrait { display: none; }
-[data-theme="dark"] .hero__media .workbook { display: block; }
-.workbook__bar {
-  display: flex; align-items: center; justify-content: space-between; gap: 12px;
-  padding: 10px 14px; font-size: .68rem; letter-spacing: .12em;
-  color: #aabdb3; border-bottom: 1px solid var(--line-base);
-  background: #13201d;
-}
-.workbook__bar--end { border-bottom: 0; border-top: 1px solid var(--line-base); }
-.workbook__dots { display: inline-flex; gap: 5px; }
-.workbook__dots i { width: 7px; height: 7px; border-radius: 50%; background: #2d423a; }
-.workbook__dots i:first-child { background: #91e6aa; }
-.workbook__grid {
-  position: relative; display: grid; place-items: center;
-  aspect-ratio: 1.5;
-  background-color: #10201a;
-  background-image:
-    linear-gradient(90deg, rgba(145, 230, 170, .13) 1px, transparent 1px),
-    linear-gradient(rgba(145, 230, 170, .13) 1px, transparent 1px);
-  background-size: 9.1% 12.5%, 9.1% 12.5%;
-  background-position: center;
-}
-.workbook__photo {
-  width: 47%; aspect-ratio: 1; overflow: hidden;
-  border-radius: 11px; border: 1px solid #91e6aa;
-  box-shadow: 0 0 0 9px rgba(145, 230, 170, .11);
-  background: #13201d;
-}
-.workbook__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
-.workbook__cell {
-  position: absolute; width: 74px; height: 44px;
-  background: rgba(145, 230, 170, .13);
-  border: 1px solid rgba(145, 230, 170, .32);
-}
-.workbook__cell--a { top: 22%; inset-inline-start: 5%; }
-.workbook__cell--b { bottom: 14%; inset-inline-end: 4%; }
-.workbook__tag {
-  position: absolute; display: grid; place-items: center;
-  width: 26px; height: 22px; font-size: .68rem; font-weight: 600;
-  background: #91e6aa; color: #10251a; border-radius: 3px;
-}
-.workbook__tag--fx { top: 6%; inset-inline-end: 7%; }
-.workbook__tag--a1 { bottom: 6%; inset-inline-start: 7%; }
-
 /* hero strip */
 .hero__strip {
   display: flex; align-items: center; justify-content: space-between; gap: 18px;
