@@ -3,12 +3,12 @@ PORTFOLIO.skills = [
   {
     icon: 'formula',
     title: { ar: 'Excel وتحليل البيانات', en: 'Excel & data analysis' },
-    items: ['Microsoft Excel', 'PivotTables', 'VLOOKUP', 'XLOOKUP', 'SUMIFS', 'Power Query', 'Data Validation', 'Conditional Formatting', { ar: 'لوحات المعلومات', en: 'Dashboards' }],
+    items: ['Microsoft Excel', 'Google Sheets', 'PivotTables', 'VLOOKUP', 'XLOOKUP', 'SUMIFS', 'Power Query', 'Data Validation', 'Conditional Formatting', { ar: 'لوحات المعلومات', en: 'Dashboards' }],
   },
   {
     icon: 'report',
     title: { ar: 'أوفيس', en: 'Office' },
-    items: ['Word', 'PowerPoint'],
+    items: ['Word', 'PowerPoint', 'Google Docs'],
   },
   {
     icon: 'clean',
@@ -23,7 +23,7 @@ PORTFOLIO.skills = [
   {
     icon: 'grid',
     title: { ar: 'أدوات الذكاء الاصطناعي', en: 'AI tools' },
-    items: ['ChatGPT', 'Claude', 'Gemini'],
+    items: ['ChatGPT', 'Claude', 'Gemini', 'Google Flow', 'CapCut'],
   },
   {
     icon: 'grid',
