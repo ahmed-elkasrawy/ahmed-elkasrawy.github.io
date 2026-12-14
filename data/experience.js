@@ -14,7 +14,6 @@ PORTFOLIO.experience = [
   {
     title: { ar: 'إعداد أبحاث وعروض تقديمية', en: 'Academic Research & Presentations' },
     organization: { ar: 'عمل حر — عن بُعد', en: 'Freelance — Remote' },
-    date: { ar: 'عن بُعد', en: 'Remote' },
     description: { ar: 'تنسيق وإخراج أبحاث أكاديمية وتقارير، وبناء عروض PowerPoint مرتبة وقابلة للعرض، وتنسيق مستندات Word بشكل احترافي.', en: 'Format and lay out academic research and reports, build tidy presentation-ready PowerPoint decks, and format Word documents professionally.' },
   },
 ];
