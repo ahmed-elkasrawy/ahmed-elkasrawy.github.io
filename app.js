@@ -208,12 +208,16 @@
       <p>${esc(L(item.description))}</p>
     </article>`).join('');
     const seen = new Set();
-    const tools = [];
-    for (const group of skills) for (const item of group.items || []) {
-      const label = L(item);
-      if (label && !seen.has(label)) { seen.add(label); tools.push(label); }
-    }
-    $('#tools-list').innerHTML = tools.map((label) => `<li>${esc(label)}</li>`).join('');
+    $('#tools-list').innerHTML = skills.map((group) => {
+      const chips = [];
+      for (const item of group.items || []) {
+        const label = L(item);
+        if (label && !seen.has(label)) { seen.add(label); chips.push(`<li>${esc(label)}</li>`); }
+      }
+      if (!chips.length) return '';
+      const cls = group.learning ? 'tools__group tools__group--learning' : 'tools__group';
+      return `<li class="${cls}"><span class="tools__group-title">${esc(L(group.title))}</span><ul class="tools__chips">${chips.join('')}</ul></li>`;
+    }).join('');
   }
 
   function renderAbout() {

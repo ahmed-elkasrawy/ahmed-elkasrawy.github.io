@@ -780,3 +780,17 @@ html[dir="rtl"] .js .hero__role.is-in .hero__role-line { transform: scaleX(1); }
 [data-theme="dark"] { --accent-alt: var(--accent); }
 .card__eyebrow, .details__label, .section-head__num { color: var(--accent-alt); }
 .section--alt .pill:hover, .section--alt .tools__list li:hover { color: var(--accent-alt); border-color: var(--accent-alt); }
+
+/* ---------- Skills: grouped chips ---------- */
+.tools { align-items: flex-start; }
+.tools__list { flex-direction: column; gap: 10px; flex: 1 1 100%; }
+.tools__group { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.tools__group-title { font-size: .78rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--fg-dim); flex: 0 0 auto; min-width: 9.5em; }
+html[lang="ar"] .tools__group-title { letter-spacing: 0; text-transform: none; font-size: .85rem; min-width: 11em; }
+.tools__chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.tools__group--learning .tools__group-title { color: var(--accent-alt); }
+.tools__group--learning .tools__chips li { border-style: dashed; }
+@media (max-width: 560px) {
+  .tools__group { gap: 8px; }
+  .tools__group-title, html[lang="ar"] .tools__group-title { min-width: 0; flex: 1 1 100%; }
+}
