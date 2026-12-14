@@ -43,7 +43,7 @@ PORTFOLIO.samples = [
     },
     tools: ['Microsoft Excel', { ar: 'معادلات', en: 'Formulas' }, 'SUM'],
     file: 'assets/samples/Ahmed-Elkasrawy-Client-Settlement-Sample.xlsx',
-    images: [{ src: 'assets/samples/client-settlement.png', alt: { ar: 'لقطة من ورقة تصفية حساب عميل ببيانات توضيحية', en: 'Screenshot of the client settlement sheet with illustrative data' } }],
+    images: [{ src: 'assets/samples/client-settlement.webp', alt: { ar: 'لقطة من ورقة تصفية حساب عميل ببيانات توضيحية', en: 'Screenshot of the client settlement sheet with illustrative data' } }],
   },
   {
     id: 'salt-custody-sheet', category: 'transportation-custody', sample: true,
@@ -55,7 +55,7 @@ PORTFOLIO.samples = [
     },
     tools: ['Microsoft Excel', 'COUNTIF', 'SUMIF'],
     file: 'assets/samples/Ahmed-Elkasrawy-Salt-Custody-Sample.xlsx',
-    images: [{ src: 'assets/samples/salt-custody.png', alt: { ar: 'لقطة من سجل عهدة نقل ملح ببيانات توضيحية', en: 'Screenshot of the salt custody sheet with illustrative data' } }],
+    images: [{ src: 'assets/samples/salt-custody.webp', alt: { ar: 'لقطة من سجل عهدة نقل ملح ببيانات توضيحية', en: 'Screenshot of the salt custody sheet with illustrative data' } }],
   },
   {
     id: 'cheque-tracker-sheet', category: 'cheques', sample: true,
@@ -67,7 +67,7 @@ PORTFOLIO.samples = [
     },
     tools: ['Microsoft Excel', 'SUMIF', { ar: 'تنسيق شرطي', en: 'Conditional formatting' }],
     file: 'assets/samples/Ahmed-Elkasrawy-Cheque-Tracker-Sample.xlsx',
-    images: [{ src: 'assets/samples/cheque-tracker.png', alt: { ar: 'لقطة من ورقة متابعة الشيكات ببيانات توضيحية', en: 'Screenshot of the cheque tracker with illustrative data' } }],
+    images: [{ src: 'assets/samples/cheque-tracker.webp', alt: { ar: 'لقطة من ورقة متابعة الشيكات ببيانات توضيحية', en: 'Screenshot of the cheque tracker with illustrative data' } }],
   },
   {
     id: 'monthly-expenses-sheet', category: 'excel-reports', sample: true,
@@ -79,7 +79,7 @@ PORTFOLIO.samples = [
     },
     tools: ['Microsoft Excel', { ar: 'جداول ورسوم', en: 'Charts' }, 'INDEX/MATCH'],
     file: 'assets/samples/Ahmed-Elkasrawy-Monthly-Expenses-Sample.xlsx',
-    images: [{ src: 'assets/samples/monthly-expenses.png', alt: { ar: 'لقطة من تقرير المصاريف الشهرية ببيانات توضيحية', en: 'Screenshot of the monthly expenses report with illustrative data' } }],
+    images: [{ src: 'assets/samples/monthly-expenses.webp', alt: { ar: 'لقطة من تقرير المصاريف الشهرية ببيانات توضيحية', en: 'Screenshot of the monthly expenses report with illustrative data' } }],
   }
 
 ];

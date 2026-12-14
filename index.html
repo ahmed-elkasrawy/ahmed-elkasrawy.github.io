@@ -20,7 +20,7 @@
   <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="./assets/fonts/poppins-latin-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./assets/fonts/prata-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="./assets/images/ahmed.jpg" as="image">
+  <link rel="preload" href="./assets/images/ahmed.avif" as="image" type="image/avif" fetchpriority="high">
   <link rel="stylesheet" href="./assets/fonts/fonts.css">
   <link rel="stylesheet" href="./styles.css">
   <script src="./preferences.js"></script>
@@ -93,7 +93,11 @@
           <div class="portrait">
             <span class="portrait__frame" aria-hidden="true"></span>
             <figure class="portrait__photo">
-              <img src="./assets/images/ahmed.jpg" width="1024" height="1024" alt="Ahmed Mohamed Elkasrawy" id="heroPhoto" fetchpriority="high" decoding="async">
+              <picture>
+                <source srcset="./assets/images/ahmed.avif" type="image/avif">
+                <source srcset="./assets/images/ahmed.webp" type="image/webp">
+                <img src="./assets/images/ahmed.jpg" width="1024" height="1024" alt="Ahmed Mohamed Elkasrawy" id="heroPhoto" fetchpriority="high" decoding="async">
+              </picture>
             </figure>
             <div class="portrait__badge">
               <span class="portrait__badge-num" data-t="hero.badge.num">Since</span>
