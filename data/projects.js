@@ -22,6 +22,18 @@ PORTFOLIO.samples = [
     images: [{ src: 'assets/samples/bank-reconciliation.webp', alt: { ar: 'صفحة تقرير المطابقة البنكية ببيانات توضيحية', en: 'Bank reconciliation report page with illustrative data' } }],
   },
   {
+    id: 'order-tracking-sheet', category: 'excel-reports', sample: true,
+    title: { ar: 'متابعة الأوردرات وحالة التنفيذ', en: 'Order Tracking & Delivery Status' },
+    description: { ar: 'سبعة أوردرات على مراحل التنفيذ: ملخص لكل مرحلة، والطلبات المتأخرة بعددها وقيمتها ونسبتها، ورسم بياني للمقارنة.', en: 'Seven orders across the delivery stages: a summary per stage, late orders with their count, value and share, and a comparison chart.' },
+    details: {
+      ar: 'كل أوردر بتاريخه وعميله وحالته وقيمته، وأيام التأخر بتتحسب بمعادلة من تاريخ التقرير مش مكتوبة بالإيد. تحت الجدول ملخص للمراحل بمعادلات COUNTIF و SUMIF، وعدد وقيمة الطلبات المتأخرة بمعادلات COUNTIFS و SUMIF، والنسبة بتطلع لوحدها. إجمالي الجدول بيطابق مجموع المراحل، والملف جاهز بالمعادلات كلها، والأسماء والأرقام توضيحية.',
+      en: 'Each order carries its date, client, stage and value, and the days late come from a formula against the report date instead of being typed in. Below the table a stage summary uses COUNTIF and SUMIF, the late orders and their value use COUNTIFS and SUMIF, and the share calculates itself. The table total matches the stage total, and the workbook ships with every formula in place; names and figures are illustrative.'
+    },
+    tools: ['Microsoft Excel', 'COUNTIFS', 'SUMIF', { ar: 'رسم بياني', en: 'Chart' }],
+    file: 'assets/samples/Ahmed-Elkasrawy-Order-Tracking-Sample.xlsx',
+    images: [{ src: 'assets/samples/order-tracking.webp', alt: { ar: 'صفحة تقرير متابعة الأوردرات ببيانات توضيحية', en: 'Order tracking report page with illustrative data' } }],
+  },
+  {
     id: 'client-settlement-sheet', category: 'customer-settlements', sample: true,
     title: { ar: 'تصفية حساب عميل', en: 'Client Account Settlement' },
     description: { ar: 'تصفية شهرية لعميل واحد: النقلات والنولون والكارتة والعهدة والرصيد السابق في ورقة واحدة.', en: 'A monthly settlement for one client: trips, haulage rate, card fee, advances and the previous balance on one sheet.' },
