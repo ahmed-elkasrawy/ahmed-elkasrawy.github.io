@@ -26,9 +26,14 @@ PORTFOLIO.skills = [
     items: ['ChatGPT', 'Claude', 'Gemini', 'Google Flow', 'CapCut'],
   },
   {
+    icon: 'entry',
+    title: { ar: 'البيانات والبرمجة', en: 'Data & programming' },
+    items: ['SQL', 'Python'],
+  },
+  {
     icon: 'grid',
     learning: true,
     title: { ar: 'أساسيات (قيد التعلم)', en: 'Foundations (learning)' },
-    items: ['Power BI', 'SQL', 'Python'],
+    items: ['Power BI'],
   },
 ];
