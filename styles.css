@@ -1,29 +1,30 @@
 /* =========================================================
    Ahmed Elkasrawy — Excel portfolio
-   Light: deep green #0F3B2E · cream #F5F1E8 · orange #FF7A47
-   Dark:  #0c1413 · panel #10201a · green #b8f5c8
+   Light: pale mint #EFF4F0 · ink #16241D · orange #EF6C33
+   Dark:  #0D1512 · panel #131E19 · orange #FF875A
    ========================================================= */
 
 /* ---------- Tokens ---------- */
 :root {
   color-scheme: light;
-  --bg: #0F3B2E;
-  --bg-deep: #0B2E24;
-  --bg-ink: #071F19;
-  --alt: #F5F1E8;
+  --bg: #EFF4F0;
+  --bg-deep: #E7EEE9;
+  --bg-ink: #E0E8E2;
+  --alt: #FFFFFF;
   --alt-deep: #FFFFFF;
-  --on-base: #F5F1E8;
-  --on-base-dim: rgba(245, 241, 232, .74);
-  --on-alt: #0F3B2E;
-  --on-alt-dim: rgba(15, 59, 46, .72);
-  --accent: #FF7A47;
-  --accent-ink: #071F19;
-  --line-base: rgba(245, 241, 232, .16);
-  --line-alt: rgba(15, 59, 46, .16);
-  --card-base: rgba(245, 241, 232, .05);
-  --card-alt: rgba(15, 59, 46, .045);
-  --header-bg: rgba(11, 46, 36, .82);
-  --shadow: 0 30px 60px -34px rgba(4, 26, 19, .75);
+  --on-base: #16241D;
+  --on-base-dim: rgba(22, 36, 29, .70);
+  --on-alt: #16241D;
+  --on-alt-dim: rgba(22, 36, 29, .68);
+  --accent: #EF6C33;
+  --accent-text: #B3430F;
+  --accent-ink: #16241D;
+  --line-base: rgba(22, 36, 29, .13);
+  --line-alt: rgba(22, 36, 29, .13);
+  --card-base: #FFFFFF;
+  --card-alt: rgba(22, 36, 29, .03);
+  --header-bg: rgba(239, 244, 240, .88);
+  --shadow: 0 26px 52px -28px rgba(22, 36, 29, .26);
   --font-body: 'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-display: 'Prata', Georgia, 'Times New Roman', serif;
   --radius: 22px;
@@ -40,22 +41,23 @@ html[lang="ar"] {
 }
 [data-theme="dark"] {
   color-scheme: dark;
-  --bg: #0c1413;
-  --bg-deep: #10201a;
-  --bg-ink: #07130d;
-  --alt: #10201a;
-  --alt-deep: #13201d;
-  --on-base: #f1f7f0;
-  --on-base-dim: #aabdb3;
-  --on-alt: #f1f7f0;
-  --on-alt-dim: #aabdb3;
-  --accent: #b8f5c8;
-  --accent-ink: #10251a;
-  --line-base: #2d423a;
-  --line-alt: #2d423a;
-  --card-base: rgba(241, 247, 240, .035);
-  --card-alt: rgba(241, 247, 240, .045);
-  --header-bg: rgba(12, 20, 19, .84);
+  --bg: #0D1512;
+  --bg-deep: #111A16;
+  --bg-ink: #080D0B;
+  --alt: #131E19;
+  --alt-deep: #172420;
+  --on-base: #EDF2EE;
+  --on-base-dim: rgba(237, 242, 238, .72);
+  --on-alt: #EDF2EE;
+  --on-alt-dim: rgba(237, 242, 238, .72);
+  --accent: #FF875A;
+  --accent-text: #FFA183;
+  --accent-ink: #101B16;
+  --line-base: rgba(237, 242, 238, .16);
+  --line-alt: rgba(237, 242, 238, .16);
+  --card-base: rgba(237, 242, 238, .05);
+  --card-alt: rgba(237, 242, 238, .05);
+  --header-bg: rgba(13, 21, 18, .86);
   --shadow: 0 30px 60px -34px rgba(0, 0, 0, .8);
 }
 
@@ -252,8 +254,8 @@ html[dir="rtl"] .hero__glow { inset: auto auto -34% -12%; }
 .hero__hello { display: flex; align-items: center; gap: .65em; font-size: clamp(.98rem, 1.3vw, 1.1rem); color: var(--on-base-dim); margin-bottom: .5em; }
 .hero__dot { width: 9px; height: 9px; border-radius: 50%; background: var(--accent); animation: ping 2.6s infinite; }
 @keyframes ping {
-  0% { box-shadow: 0 0 0 0 rgba(255, 122, 71, .55); }
-  70%, 100% { box-shadow: 0 0 0 12px rgba(255, 122, 71, 0); }
+  0% { box-shadow: 0 0 0 0 rgba(239, 108, 51, .55); }
+  70%, 100% { box-shadow: 0 0 0 12px rgba(239, 108, 51, 0); }
 }
 [data-theme="dark"] .hero__dot { animation-name: pingGreen; }
 @keyframes pingGreen {
@@ -754,8 +756,8 @@ html[dir="rtl"] .js .hero__role.is-in .hero__role-line { transform: scaleX(1); }
   .btn--primary:hover, .btn--primary:focus-visible { animation: btnBreathe 2.6s ease-in-out infinite; }
 }
 @keyframes btnBreathe {
-  0%, 100% { box-shadow: 0 8px 18px -10px rgba(255, 122, 71, .35); }
-  50% { box-shadow: 0 14px 30px -10px rgba(255, 122, 71, .60); }
+  0%, 100% { box-shadow: 0 8px 18px -10px rgba(239, 108, 51, .35); }
+  50% { box-shadow: 0 14px 30px -10px rgba(239, 108, 51, .60); }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -777,7 +779,7 @@ html[dir="rtl"] .js .hero__role.is-in .hero__role-line { transform: scaleX(1); }
 }
 
 /* ---------- Orange text on cream sections (AA) ---------- */
-:root { --accent-alt: #C2410C; }
+:root { --accent-alt: #B3430F; }
 [data-theme="dark"] { --accent-alt: var(--accent); }
 .card__eyebrow, .details__label, .section-head__num { color: var(--accent-alt); }
 .section--alt .pill:hover, .section--alt .tools__list li:hover { color: var(--accent-alt); border-color: var(--accent-alt); }
@@ -795,3 +797,16 @@ html[lang="ar"] .tools__group-title { letter-spacing: 0; text-transform: none; f
   .tools__group { gap: 8px; }
   .tools__group-title, html[lang="ar"] .tools__group-title { min-width: 0; flex: 1 1 100%; }
 }
+
+/* ---- light-ground adjustments ---- */
+.hero__role, .card__eyebrow, .section-head__num, .menu__list a small,
+.disciplines svg, .pill:hover, .filter:hover { color: var(--accent-text); }
+.disciplines li::before, .hero__dot, .scroll-cue__line::after { background-color: var(--accent); }
+.portrait__frame { background: none; border: 1.5px solid var(--accent); }
+.portrait__photo { box-shadow: var(--shadow), 0 0 0 1px var(--line-base); }
+.hero__glow { background: radial-gradient(closest-side, rgba(242, 107, 58, .10), transparent 72%); }
+[data-theme="dark"] .hero__glow { background: radial-gradient(closest-side, rgba(255, 138, 92, .12), transparent 72%); }
+.disciplines li { color: var(--on-base); }
+.social { border-color: var(--line-base); color: var(--on-base); }
+.btn--ghost { border-color: var(--line-base); color: var(--on-base); }
+.hero__lead, .hero__hello { color: var(--on-base-dim); }

@@ -32,7 +32,7 @@
   const WORDS = {
     en: {
       skip: 'Skip to content', menu: 'Menu', 'nav.label': 'Main navigation', 'menu.open': 'Open navigation menu', 'menu.close': 'Close navigation menu',
-      'brand.role': 'Data entry · Accounting · Excel', home: 'Home',
+      'brand.role': 'Data analysis · Excel · Accounting', home: 'Home',
       'nav.work': 'Work', 'nav.samples': 'Samples', 'nav.services': 'Services', 'nav.about': 'About', 'nav.experience': 'Experience', 'nav.contact': 'Contact',
       'hero.hello': 'Hello, I’m', 'hero.cta.work': 'Explore my work', 'hero.cta.talk': 'Get in touch',
       'hero.badge.num': 'Since', 'hero.badge.label': '2023', 'hero.scroll': 'Scroll',
@@ -55,11 +55,11 @@
       'empty.samples': 'No work samples have been added yet.', 'empty.contact': 'No contact links have been added yet.',
       'footer.rights': 'All rights reserved.', 'footer.top': 'Back to top',
       'theme.toDark': 'Switch to dark mode', 'theme.toLight': 'Switch to light mode', 'lang.switch': 'التبديل إلى العربية',
-      'disciplines': ['Microsoft Excel', 'Data entry', 'Accounting'],
+      'disciplines': ['Data analysis', 'Microsoft Excel', 'Data entry', 'Accounting'],
     },
     ar: {
       skip: 'تخطَ إلى المحتوى', menu: 'القائمة', 'nav.label': 'التنقل الرئيسي', 'menu.open': 'افتح قائمة التنقل', 'menu.close': 'أغلق قائمة التنقل',
-      'brand.role': 'إدخال بيانات · محاسبة · Excel', home: 'الرئيسية',
+      'brand.role': 'تحليل بيانات · Excel · محاسبة', home: 'الرئيسية',
       'nav.work': 'الأعمال', 'nav.samples': 'نماذج العمل', 'nav.services': 'الخدمات', 'nav.about': 'عني', 'nav.experience': 'الخبرة', 'nav.contact': 'التواصل',
       'hero.hello': 'أهلًا، أنا', 'hero.cta.work': 'استعرض أعمالي', 'hero.cta.talk': 'تواصل معي',
       'hero.badge.num': 'منذ', 'hero.badge.label': '2023', 'hero.scroll': 'انزل',
@@ -82,7 +82,7 @@
       'empty.samples': 'لم تُضف نماذج عمل بعد.', 'empty.contact': 'لم تُضف وسائل تواصل بعد.',
       'footer.rights': 'جميع الحقوق محفوظة.', 'footer.top': 'العودة إلى أعلى',
       'theme.toDark': 'التبديل إلى الوضع الداكن', 'theme.toLight': 'التبديل إلى الوضع الفاتح', 'lang.switch': 'Switch to English',
-      'disciplines': ['Microsoft Excel', 'إدخال البيانات', 'المحاسبة'],
+      'disciplines': ['تحليل البيانات', 'Microsoft Excel', 'إدخال البيانات', 'المحاسبة'],
     },
   };
   const t = (key) => (WORDS[lang] && WORDS[lang][key]) ?? WORDS.en[key] ?? '';
@@ -154,7 +154,7 @@
     $('#heroRole').textContent = String(L(profile.role)).split('|').map((part) => part.trim()).filter(Boolean).join(' · ');
     $('#heroLead').textContent = L(profile.tagline);
     $('#heroPhoto').alt = name;
-    $('#disciplines').innerHTML = t('disciplines').map((label, i) => `<li>${svg(['grid', 'entry', 'cheque'][i] || 'grid')}<span>${esc(label)}</span></li>`).join('');
+    $('#disciplines').innerHTML = t('disciplines').map((label, i) => `<li>${svg(['report', 'grid', 'entry', 'cheque'][i] || 'grid')}<span>${esc(label)}</span></li>`).join('');
   }
 
   /* ---------------- Sections ---------------- */
@@ -402,7 +402,7 @@
     button.innerHTML = svg(next === 'dark' ? 'sun' : 'moon');
     button.setAttribute('aria-label', t(next === 'dark' ? 'theme.toLight' : 'theme.toDark'));
     const meta = $('meta[name="theme-color"]');
-    if (meta) meta.content = next === 'dark' ? '#0c1413' : '#0F3B2E';
+    if (meta) meta.content = next === 'dark' ? '#0D1512' : '#EFF4F0';
   }
 
   /* ---------------- Language ---------------- */

@@ -5,7 +5,7 @@ PORTFOLIO.profile = {
   nameLines: { ar: ['أحمد محمد', 'القصراوي'], en: ['Ahmed Mohamed', 'Elkasrawy'] },
   shortName: { ar: 'أحمد القصراوي', en: 'Ahmed Elkasrawy' },
   initials: 'AE',
-  role: { ar: 'متخصص إدخال بيانات | محاسب | متخصص Excel', en: 'Data Entry Specialist | Accountant | Excel Specialist' },
+  role: { ar: 'تحليل البيانات | متخصص Excel | محاسب | متخصص إدخال بيانات', en: 'Data Analysis | Excel Specialist | Accountant | Data Entry Specialist' },
   tagline: { ar: 'أحوّل البيانات الخام إلى معلومات دقيقة ومنظمة وقابلة للاستخدام.', en: 'Turning Raw Data into Accurate, Organized & Actionable Information.' },
   about: {
     ar: 'أنا متخصص في إدخال البيانات ومحاسب مصري. أعمل يوميًا على Microsoft Excel في تصفيات حسابات العملاء، ومراجعة عهدة النقل والشيكات، وتنظيم البيانات المالية ومطابقتها.',
