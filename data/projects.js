@@ -10,6 +10,18 @@ PORTFOLIO.categories = [
 // لقطات من ملفات Excel حقيقية بُنيت لهذا المعرض. الأسماء والأرقام توضيحية، وكل ملف قابل للتنزيل.
 PORTFOLIO.samples = [
   {
+    id: 'bank-reconciliation-sheet', category: 'accounting', sample: true,
+    title: { ar: 'مطابقة بنكية شهرية', en: 'Monthly Bank Reconciliation' },
+    description: { ar: 'مطابقة كشف البنك مع دفتر الأستاذ في ورقتين: البنود غير المطابقة، ثم تصفية الرصيدين حتى فرق صفر.', en: 'Bank statement matched to the general ledger across two sheets: unmatched items, then a tie-out of both balances to zero.' },
+    details: {
+      ar: 'الورقة الأولى فيها حركة البنك، والدفاتر بتتسحب بمعادلة VLOOKUP من ورقة دفتر الأستاذ بالمرجع، فمافيش رقم مكتوب مرتين. البنود غير المطابقة خلية منها فاضية والفرق بيطلع لوحده، وتحت الجدول تصفية للرصيدين بتنتهي بفرق صفر، وجنبها رسم بياني للمقارنة. الملف جاهز بالمعادلات كلها، والأسماء والأرقام توضيحية.',
+      en: 'The first sheet holds the bank movement, and ledger amounts are pulled with VLOOKUP from a separate ledger sheet by reference, so no figure is typed twice. Unmatched rows keep one side empty and the difference calculates itself; below the table a tie-out walks both balances to a zero difference, with a comparison chart beside it. The workbook ships with every formula in place; names and figures are illustrative.'
+    },
+    tools: ['Microsoft Excel', 'VLOOKUP', 'SUMIF', { ar: 'رسم بياني', en: 'Chart' }],
+    file: 'assets/samples/Ahmed-Elkasrawy-Bank-Reconciliation-Sample.xlsx',
+    images: [{ src: 'assets/samples/bank-reconciliation.webp', alt: { ar: 'صفحة تقرير المطابقة البنكية ببيانات توضيحية', en: 'Bank reconciliation report page with illustrative data' } }],
+  },
+  {
     id: 'client-settlement-sheet', category: 'customer-settlements', sample: true,
     title: { ar: 'تصفية حساب عميل', en: 'Client Account Settlement' },
     description: { ar: 'تصفية شهرية لعميل واحد: النقلات والنولون والكارتة والعهدة والرصيد السابق في ورقة واحدة.', en: 'A monthly settlement for one client: trips, haulage rate, card fee, advances and the previous balance on one sheet.' },
