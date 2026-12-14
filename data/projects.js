@@ -110,6 +110,7 @@ PORTFOLIO.projects = [
     },
     tools: ['Microsoft Excel', { ar: 'جدول محوري', en: 'PivotTable' }, 'SUMIFS', { ar: 'رسم بياني', en: 'Chart' }],
     pdf: 'assets/reports/pivot-sales.pdf',
+    xlsx: 'assets/samples/Ahmed-Elkasrawy-Pivot-Sales-Sample.xlsx',
     images: [{ src: 'assets/cards/pivot-sales.webp', alt: { ar: 'صفحة تحليل مبيعات بجدول محوري', en: 'Pivot sales analysis page' } }],
   },
   {
@@ -122,6 +123,7 @@ PORTFOLIO.projects = [
     },
     tools: ['Microsoft Excel', { ar: 'لوحة مؤشرات', en: 'Dashboard' }, 'SUMIF', { ar: 'رسوم متعددة', en: 'Multiple charts' }],
     pdf: 'assets/reports/company-dashboard.pdf',
+    xlsx: 'assets/samples/Ahmed-Elkasrawy-Company-Dashboard-Sample.xlsx',
     images: [{ src: 'assets/cards/company-dashboard.webp', alt: { ar: 'لوحة متابعة الشركة ببيانات توضيحية', en: 'Company dashboard with illustrative data' } }],
   },
 ];
