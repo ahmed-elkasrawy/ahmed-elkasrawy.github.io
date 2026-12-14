@@ -123,6 +123,6 @@ PORTFOLIO.projects = [
     tools: ['Microsoft Excel', { ar: 'جدول محوري', en: 'PivotTable' }, 'SUMIFS', { ar: 'رسم بياني', en: 'Chart' }],
     pdf: 'assets/reports/pivot-sales.pdf',
     xlsx: 'assets/samples/Ahmed-Elkasrawy-Pivot-Sales-Sample.xlsx',
-    images: [{ src: 'assets/cards/pivot-sales.webp', w: 1200, h: 819, alt: { ar: 'صفحة تحليل مبيعات بجدول محوري', en: 'Pivot sales analysis page' } }],
+    images: [{ src: 'assets/cards/pivot-sales.webp', w: 1200, h: 808, alt: { ar: 'صفحة تحليل مبيعات بجدول محوري', en: 'Pivot sales analysis page' } }],
   },
 ];
