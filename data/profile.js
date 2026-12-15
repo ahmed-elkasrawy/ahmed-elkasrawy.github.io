@@ -12,7 +12,7 @@ PORTFOLIO.profile = {
     en: 'I’m an Egyptian data entry specialist and accountant. I use Microsoft Excel daily to reconcile customer accounts, review transport custody records and cheques, and organize and verify financial data.'
   },
   approach: {
-    ar: 'أنظّم البيانات، وأراجع الأرقام، وأربط الشيتات بالمعادلات والجداول المحورية لتسهيل المراجعة والمتابعة.',
+    ar: 'أنظّم البيانات، وأراجع الأرقام، وأربط أوراق العمل بالمعادلات والجداول المحورية لتسهيل المراجعة والمتابعة.',
     en: 'I clean data, check figures, and use formulas and Pivot Tables to make spreadsheets easier to review and maintain.'
   },
   photo: 'assets/images/ahmed.jpg',

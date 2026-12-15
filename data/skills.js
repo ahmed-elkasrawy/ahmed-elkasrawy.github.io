@@ -30,4 +30,9 @@ PORTFOLIO.skills = [
     title: { ar: 'البيانات والبرمجة', en: 'Data & programming' },
     items: ['SQL', 'Python', { ar: 'Power BI — تقارير ولوحات تفاعلية', en: 'Power BI reports & dashboards' }],
   },
+  {
+    icon: 'grid',
+    title: { ar: 'برامج Microsoft', en: 'Microsoft programs' },
+    items: [{ ar: 'جميع البرامج', en: 'All programs' }],
+  },
 ];
